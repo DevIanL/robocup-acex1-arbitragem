@@ -1,0 +1,42 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Banco SQLite (gerado no primeiro boot)
+*.db
+*.db-journal
+*.db.bak-*
+*.sqlite
+*.sqlite3
+
+# Node / Vite (qualquer subpasta)
+node_modules/
+dist/
+dev-dist/
+
+# Artefatos de build TypeScript
+*.tsbuildinfo
+
+# Config do Vite compilada (a fonte é o vite.config.ts)
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Logs e saídas de execução local
+*.log
+*.out
+*.err
+
+# Ambiente / sistema
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Editores / IDE
+.vscode/
+.idea/
+*.code-workspace
+*.swp
